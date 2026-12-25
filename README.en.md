@@ -23,7 +23,7 @@
 <h3>しめとこ。 · SHIMETOKO</h3>
 <b>A checkout demo inspired by the register I built for my mother’s salon.</b><br>
 The salon has used its register since October 2025. I redesigned checkout in React and TypeScript so the cashier can correct one person’s order while keeping a shared bill intact.<br><br>
-<a href="https://tsukasa-art.com/projects/salon-register/">Case study</a> · <a href="https://salon-register-demo.pages.dev/">Earlier demo</a> · <a href="https://github.com/tsukasa-art/salon-register-demo">GitHub</a>
+<a href="https://tsukasa-art.com/projects/salon-register/">Case study</a> · <a href="https://salon-register-demo.pages.dev/">Earlier demo</a> · <a href="https://github.com/tsukasa-art/shimetoko">GitHub</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://tsukasa-art.com/projects/jan-sync/"><img src="./assets/jan.jpg" alt="JAN Sync public demo: scanning a barcode on a phone"></a>
