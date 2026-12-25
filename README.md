@@ -19,11 +19,11 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://tsukasa-art.com/projects/salon-register/"><img src="./assets/salon.jpg" alt="Salon Register の公開デモ。スマホの会計画面"></a>
-<h3>Salon Register</h3>
-<b>美容室で、2025年10月から毎日使われているレジ。</b><br>
-施術の組み合わせで変わる割引を、会計の中で自動で計算します。スタッフの手計算をなくし、計算ミスと接客の待ち時間を減らしました。<br><br>
-<a href="https://tsukasa-art.com/projects/salon-register/">事例を見る</a> · <a href="https://salon-register-demo.pages.dev/">公開デモ</a> · <a href="https://github.com/tsukasa-art/salon-register-demo">GitHub</a>
+<a href="https://tsukasa-art.com/projects/salon-register/"><img src="./assets/salon.jpg" alt="しめとこ。の注文画面。カットとカラーのセット割引を適用して9,400円"></a>
+<h3>しめとこ。</h3>
+<b>母の美容室で使うレジから生まれた会計デモ。</b><br>
+2025年10月から使っている店舗版をもとに、React と TypeScript で会計の流れを再設計しました。二人分をまとめて支払うときも、一人分だけ直せます。<br><br>
+<a href="https://tsukasa-art.com/projects/salon-register/">事例を見る</a> · <a href="https://salon-register-demo.pages.dev/">旧版デモ</a> · <a href="https://github.com/tsukasa-art/salon-register-demo">GitHub</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://tsukasa-art.com/projects/jan-sync/"><img src="./assets/jan.jpg" alt="JAN Sync の公開デモ。スマホでバーコードを読む画面"></a>
