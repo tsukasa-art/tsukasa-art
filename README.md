@@ -23,7 +23,7 @@
 <h3>しめとこ。</h3>
 <b>母の美容室で使うレジから生まれた会計デモ。</b><br>
 2025年10月から使っている店舗版をもとに、React と TypeScript で会計の流れを再設計しました。二人分をまとめて支払うときも、一人分だけ直せます。<br><br>
-<a href="https://tsukasa-art.com/projects/salon-register/">事例を見る</a> · <a href="https://salon-register-demo.pages.dev/">旧版デモ</a> · <a href="https://github.com/tsukasa-art/shimetoko">GitHub</a>
+<a href="https://tsukasa-art.com/projects/salon-register/">事例を見る</a> · <a href="https://shimetoko.tsukasa-art.com/">デモを試す</a> · <a href="https://github.com/tsukasa-art/shimetoko">GitHub</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://tsukasa-art.com/projects/jan-sync/"><img src="./assets/jan.jpg" alt="JAN Sync の公開デモ。スマホでバーコードを読む画面"></a>
